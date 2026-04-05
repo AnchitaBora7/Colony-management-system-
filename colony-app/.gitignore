@@ -1,0 +1,9 @@
+node_modules
+.next
+.env.local
+.env
+
+colony-app/node_modules
+colony-app/.next
+colony-app/.env.local
+colony-app/.env

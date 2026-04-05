@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "full_name": "Anch r",
+    "email": "anch@gmail.com",
+    "password_hash": "f9cd859ba2b0f89e5f296067f73488bb:949b522e29b17bc7e44aa0a874dbfdd22979d0dc4a73b839b42a1bcd1e7043102e77131cc2d665ddea091561d0b150ae05338b0b667c85766bf6356858509ac4",
+    "phone": "9804567321",
+    "flat_number": "A-103",
+    "ownership_type": "tenant",
+    "role": "member",
+    "join_date": "2026-04-05",
+    "created_at": "2026-04-05T09:37:18.562Z"
+  }
+]
